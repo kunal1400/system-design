@@ -1,0 +1,13 @@
+{
+  "name": "database-scalling",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "connections.ts",
+  "scripts": {
+    "check": "node check.ts"
+  },
+  "dependencies": {
+    "mysql2": "^3.27.0"
+  }
+}
